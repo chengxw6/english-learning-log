@@ -10,6 +10,7 @@ This public repository records my daily English study progress for my teacher to
 
 ## Current progress
 
+- **Listening vocabulary (精华版单词)** — Completed 1–125. Review the saved words before continuing with **126. graph**. [Listening review list 听辨收藏夹](listening-review.md)
 - **Listening sentences:** completed 1–100; continue from **sentence 101**.
 - **Reading vocabulary:** 25 recognition-only items recorded on 2026-10-22.
 
@@ -17,6 +18,8 @@ This public repository records my daily English study progress for my teacher to
 
 | Date | Category | Items | Status |
 |---|---|---:|---|
+| [2026-12-27](daily/2026-12-27-vocabulary.md) | Listening vocabulary | 125 | Completed, 10 saved for listening review |
+| [2026-12-27](daily/2026-12-27-class-notes.md) | [Part 1 课堂笔记](daily/2026-12-27-class-notes.md) | 8 | Class notes for review |
 | [2026-10-22](daily/2026-10-22.md) | Listening sentences + reading vocabulary | 30 + 25 | Completed |
 | [2026-10-21](daily/2026-10-21.md) | Listening sentences | 35 | Completed |
 | [2026-10-20](daily/2026-10-20.md) | Listening sentences | 35 | Completed |
