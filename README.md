@@ -10,7 +10,7 @@ This public repository records my daily English study progress for my teacher to
 
 ## Current progress
 
-- **精华版单词**　已背 125 个，下次从 **126. graph** 开始。[复习收藏的 10 个词](daily/2026-12-27.md#单词记忆)
+- **精华版单词**　已背 230 个，下次从 **231. cycle** 开始。[第 125–230 个单词与搭配](daily/2026-12-28.md)　[复习收藏的 10 个词](daily/2026-12-27.md#单词记忆)
 - **Listening sentences:** completed 1–100; continue from **sentence 101**.
 - **Reading vocabulary:** 25 recognition-only items recorded on 2026-10-22.
 
@@ -18,6 +18,7 @@ This public repository records my daily English study progress for my teacher to
 
 | Date | Category | Items | Status |
 |---|---|---:|---|
+| [2026-12-28](daily/2026-12-28.md) | 单词记忆与搭配 | 105 | 复习 125，新背 126–230 |
 | [2026-12-27](daily/2026-12-27.md) | 单词记忆、词汇积累、固定搭配、语法 | 125 | 已背完，重点复习 10 个 |
 | [2026-10-22](daily/2026-10-22.md) | Listening sentences + reading vocabulary | 30 + 25 | Completed |
 | [2026-10-21](daily/2026-10-21.md) | Listening sentences | 35 | Completed |
