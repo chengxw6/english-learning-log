@@ -10,7 +10,7 @@ This public repository records my daily English study progress for my teacher to
 
 ## Current progress
 
-- **精华版单词**　已背至 Excel 第 230 行 **coast**，共 225 个词。下次从第 231 行 **conservation** 开始。[第 125–230 行单词与搭配](daily/2026-12-28.md)　[复习收藏的 10 个词](daily/2026-12-27.md#单词记忆)
+- **精华版单词**　已背至 Excel 第 300 行 **poisonous**，共 295 个词。下次从第 301 行 **pole** 开始。[第 230–300 行抽查清单（71 个词、45 条搭配）](daily/2026-12-29.md)　[复习收藏的 10 个词](daily/2026-12-27.md#单词记忆)
 - **Listening sentences:** completed 1–100; continue from **sentence 101**.
 - **Reading vocabulary:** 25 recognition-only items recorded on 2026-10-22.
 
@@ -18,6 +18,7 @@ This public repository records my daily English study progress for my teacher to
 
 | Date | Category | Items | Status |
 |---|---|---:|---|
+| [2026-12-29](daily/2026-12-29.md) | 单词记忆与固定搭配 | 70 | 复习第 230 行，新背第 231–300 行 |
 | [2026-12-28](daily/2026-12-28.md) | 单词记忆与搭配 | 103 | 复习第 125 行，新背第 126–230 行 |
 | [2026-12-27](daily/2026-12-27.md) | 单词记忆、词汇积累、固定搭配、语法 | 122 | 已背至第 125 行，重点复习 10 个 |
 | [2026-10-22](daily/2026-10-22.md) | Listening sentences + reading vocabulary | 30 + 25 | Completed |
